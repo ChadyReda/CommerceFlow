@@ -1,0 +1,1 @@
+ALTER TABLE "form_field_placement" ADD COLUMN "conditions" jsonb;
